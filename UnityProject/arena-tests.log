@@ -1,0 +1,46 @@
+Unity Editor version:    6000.3.10f1 (e35f0c77bd8e)
+Branch:                  6000.3/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 26.5.1 (Build 25F80)
+Darwin version:          25.5.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        16384 MB
+Date:                    2026-12-02T10:53:50Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ghansyam" at "2026-12-02T10:53:50.485657Z"
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              670313be8df54b92b7b00fde0c58e505
+  Correlation Id:          0a6e471243833840d1a61edb37241de0
+  External correlation Id: 8445135958064317115
+  Machine Id:              iiQbIFkqtx3EH+cw4wzVuGq2igs=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ghansyam" (connect: 0.00s, validation: 0.03s, handshake: 0.20s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-ghansyam-notifications" at "2026-12-02T10:53:50.715987Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+Launching external process: /Applications/Unity/Hub/Editor/6000.3.10f1/Unity.app/Contents/Resources/PackageManager/Server/UnityPackageManager
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.3.10f1/Unity.app/Contents/MacOS/Unity
+-batchmode
+-runTests
+-testPlatform
+EditMode
+-projectPath
+/Users/ghansyam/Downloads/UnityProjects/IntelligentGameOpponent/UnityProject/IntelligentGameOpponent
+-testResults
+/Users/ghansyam/Downloads/UnityProjects/IntelligentGameOpponent/Tests/Unity/editmode-results.xml
+-logFile
+/Users/ghansyam/Downloads/UnityProjects/IntelligentGameOpponent/UnityProject/arena-tests.log
+Successfully changed project path to: /Users/ghansyam/Downloads/UnityProjects/IntelligentGameOpponent/UnityProject/IntelligentGameOpponent
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469803069233-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+/Users/ghansyam/Downloads/UnityProjects/IntelligentGameOpponent/UnityProject/IntelligentGameOpponent
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Module] Licensing Background thread has ended after 0.28s
+[Package Manager] Server process was shutdown

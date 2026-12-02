@@ -1,0 +1,19 @@
+{
+  "name": "IntelligentGameOpponent",
+  "rootNamespace": "IntelligentGameOpponent",
+  "references": [
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Unity.ML-Agents",
+    "Unity.InferenceEngine"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

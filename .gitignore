@@ -1,0 +1,18 @@
+# Python tools and environments
+.python/
+.uv-cache/
+Training/.venv/
+__pycache__/
+*.py[cod]
+
+# Unity generated data
+UnityProject/IntelligentGameOpponent/Library/
+UnityProject/IntelligentGameOpponent/Temp/
+UnityProject/IntelligentGameOpponent/Obj/
+UnityProject/IntelligentGameOpponent/Logs/
+UnityProject/IntelligentGameOpponent/UserSettings/
+
+# Training and build artifacts
+Training/builds/
+Training/logs/
+Training/checkpoints/

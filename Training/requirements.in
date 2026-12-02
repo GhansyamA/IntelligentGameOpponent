@@ -1,0 +1,7 @@
+# Unity ML-Agents 4.1.0 stable release line.
+# Keep trainer and environment packages on the same release branch.
+mlagents @ git+https://github.com/Unity-Technologies/ml-agents.git@release/4.1.0#subdirectory=ml-agents
+mlagents-envs @ git+https://github.com/Unity-Technologies/ml-agents.git@release/4.1.0#subdirectory=ml-agents-envs
+torch==2.8.0
+tensorboard>=2.14,<3
+onnx==1.15.0

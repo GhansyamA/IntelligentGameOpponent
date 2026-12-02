@@ -1,0 +1,47 @@
+{
+  "samples": 80,
+  "train_samples": 64,
+  "test_samples": 16,
+  "accuracy": 1.0,
+  "classes": [
+    "Aggressive",
+    "Balanced",
+    "Defensive",
+    "Evasive"
+  ],
+  "confusion_matrix": {
+    "Aggressive": {
+      "Aggressive": 4,
+      "Balanced": 0,
+      "Defensive": 0,
+      "Evasive": 0
+    },
+    "Balanced": {
+      "Aggressive": 0,
+      "Balanced": 4,
+      "Defensive": 0,
+      "Evasive": 0
+    },
+    "Defensive": {
+      "Aggressive": 0,
+      "Balanced": 0,
+      "Defensive": 4,
+      "Evasive": 0
+    },
+    "Evasive": {
+      "Aggressive": 0,
+      "Balanced": 0,
+      "Defensive": 0,
+      "Evasive": 4
+    }
+  },
+  "features": [
+    "attack_frequency_per_minute",
+    "dodge_frequency_per_minute",
+    "movement_ratio",
+    "average_combat_distance",
+    "defence_ratio"
+  ],
+  "seed": 42,
+  "trees": 41
+}
